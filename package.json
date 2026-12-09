@@ -1,0 +1,38 @@
+{
+  "name": "curio-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/normalize-export.mjs",
+    "check": "tsc --noEmit && eslint .",
+    "preview": "serve out -l tcp://127.0.0.1:3000"
+  },
+  "engines": { "node": ">=20.9.0" },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5",
+    "@radix-ui/react-dialog": "^1",
+    "@radix-ui/react-slot": "^1",
+    "@radix-ui/react-tabs": "^1",
+    "class-variance-authority": "^0.7",
+    "clsx": "^2",
+    "lucide-react": "^0.554",
+    "next": "^16",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-markdown": "^10",
+    "recharts": "^3",
+    "tailwind-merge": "^3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16",
+    "serve": "^14",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
